@@ -18,3 +18,5 @@ My Christmas tree is kinda borking and i wanted something original to put on it 
 - Wall loops: 3
 - Infill: 15%
 - Print speed: depends on how fast you want it done (faster means worse quality)
+
+  ### [onshape link](https://odem.onshape.com/documents/9732d9fa47fcb5422b86d559/w/8ec833992bafbdcbcb3a0ce4/e/1691b57453175332f3d1fe60)
